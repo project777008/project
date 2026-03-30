@@ -4,8 +4,7 @@
 //     Set RAILWAY_URL below to your Railway backend URL.
 // ════════════════════════════════════════════════════════════
 
-const RAILWAY_URL = 'https://YOUR-APP-NAME.up.railway.app'; // ← change this after Railway deploy
-
+const RAILWAY_URL = 'https://project-production-8d5a.up.railway.app';
 // Auto-detects local dev vs production.
 // In dev (localhost / 127.0.0.1 / file://), uses localhost:5000.
 // In production, uses RAILWAY_URL above.
